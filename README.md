@@ -10,8 +10,8 @@ Get the latest APK from [Releases](../../releases/latest).
 
 ## Verify the file
 ```
-sha256sum botz-v2.0.6.apk
-# 0e609cb1f60bf2f015c4dc5722692a796672d9631e34517e4648dae330b5b6d0
+sha256sum botz-v2.2.9.apk
+# 7755bbcadf7d9d11f32c1135f07b82336093ae77f5df739c9a4674382a901b51
 ```
 
 ## Install
